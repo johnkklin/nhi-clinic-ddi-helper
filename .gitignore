@@ -1,0 +1,5 @@
+config_clinic_drugs.json
+__pycache__/
+*.pyc
+nhi_cloud_lab_ext/
+*.lnk
